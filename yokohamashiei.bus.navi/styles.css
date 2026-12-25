@@ -22,11 +22,6 @@ h3{font-size:22px}
 .bar nav a{display:flex;align-items:center;min-height:44px;text-decoration:none;font-size:14px}
 .bar nav a:hover,.text-link:hover{text-decoration:underline}
 .bar nav .nav-download{background:var(--navy);color:#fff;border-radius:7px;padding:5px 18px}
-.season-note{background:var(--navy);color:#fff;padding:16px 0}
-.season-note p{font-size:16px;line-height:1.7}
-.season-note strong{margin-right:.5em}
-.season-note .season-sub{font-size:14px;color:#e1edf7;margin-top:4px}
-.season-note a{color:#fff}
 .hero{background:var(--cream);padding:58px 0 64px;overflow:hidden}
 .hero-grid{display:grid;grid-template-columns:1.08fr 1fr;gap:36px;align-items:center}
 .intro{font-size:15px;color:var(--muted);margin-bottom:20px}
